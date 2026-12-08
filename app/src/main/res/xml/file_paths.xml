@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Only the app's private cache folder can be shared (to Google Lens).
+         Nothing from the gallery or shared storage is exposed. -->
+    <cache-path name="captures" path="captures/" />
+</paths>
