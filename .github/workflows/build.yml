@@ -1,5 +1,8 @@
 name: Build APK
 
+permissions:
+  contents: write
+
 on:
   push:
   workflow_dispatch:
@@ -30,3 +33,9 @@ jobs:
         with:
           name: CircleSearch-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Publish APK to Release v1.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0 app/build/outputs/apk/debug/app-debug.apk --title "CircleSearch v1.0" --notes "CircleSearch debug APK - one tap download and install." || gh release upload v1.0 app/build/outputs/apk/debug/app-debug.apk --clobber
