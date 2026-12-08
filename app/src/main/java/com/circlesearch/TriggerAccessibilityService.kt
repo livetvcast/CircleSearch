@@ -33,7 +33,7 @@ class TriggerAccessibilityService : AccessibilityService() {
         super.onServiceConnected()
         if (Build.VERSION.SDK_INT >= 30) {
             try {
-                accessibilityButtonController.registerCallback(
+                accessibilityButtonController.registerAccessibilityButtonCallback(
                     object : AccessibilityButtonController.AccessibilityButtonCallback() {
                         override fun onClicked(controller: AccessibilityButtonController) {
                             launchCapture()
