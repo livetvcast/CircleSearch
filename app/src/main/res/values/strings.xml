@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CircleSearch</string>
+    <string name="accessibility_description">CircleSearch trigger only. It waits for the accessibility button or the Volume Up + Volume Down shortcut and opens the screenshot tool. It does NOT read screen text, does NOT collect data, and has no Internet access.</string>
+    <string name="main_title">CircleSearch</string>
+    <string name="main_howto">How to use:\n\n1. Tap button 1 below and turn ON CircleSearch under \"Installed services\".\n2. In the same Accessibility settings, set the Accessibility button (or the volume-key shortcut) to CircleSearch.\n3. On any screen, press the shortcut. Android will ask for screen-capture permission — this is an Android 14 rule and it appears every time.\n4. Drag with your finger to select an area (circle or rectangle), adjust the corners, then tap Search.\n5. Only the cropped area opens in Google Lens. If Lens is not available, the share sheet opens instead.</string>
+    <string name="main_privacy">Privacy:\n• No account, no ads, no analytics, no server.\n• This app has NO Internet permission.\n• Screenshots are stored only in the app\'s private cache — never in the gallery — and are deleted after use and on every app start.\n• The accessibility service cannot read screen text (canRetrieveWindowContent is OFF).</string>
+    <string name="btn_accessibility">1. Open Accessibility Settings</string>
+    <string name="btn_test">Test capture now</string>
+    <string name="btn_app_settings">App settings (battery / Vivo)</string>
+    <string name="crop_hint">Drag on the image to select an area</string>
+</resources>
